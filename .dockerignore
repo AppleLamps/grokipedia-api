@@ -1,0 +1,54 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+
+# Testing files (not needed in production)
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+*.cover
+.hypothesis/
+test_api.py
+conftest.py
+pytest.ini
+run_tests.bat
+run_tests.sh
+
+# Environment files
+.env
+.env.*
+*.env
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Git
+.git/
+.gitignore
+
+# Documentation (optional - can remove to reduce image size)
+*.md
+README.md
+grokipedia-sdk/README.md
+grokipedia-sdk/example.py
+
+# Docker files
+Dockerfile
+.dockerignore
+docker-compose.yml
+
